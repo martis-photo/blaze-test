@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlazeRP.lt - Miesto Kronikos</title>
+  <style>
+    /* BENDRAS STILIUS */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+    body { background: #0b0b0b; color: #fff; line-height: 1.6; }
+
+    /* HEADER */
+    header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: #111; position: sticky; top: 0; z-index: 100; }
+    header .logo { font-size: 28px; font-weight: bold; color: #ff0000; letter-spacing: 2px; }
+    nav ul { list-style: none; display: flex; gap: 30px; }
+    nav ul li a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; }
+    nav ul li a:hover { color: #ff0000; }
+
+    /* HERO */
+    .hero { text-align: center; padding: 120px 20px; background: linear-gradient(90deg, #1a1a1a, #0b0b0b); animation: fadeIn 2s ease-in; }
+    .hero h1 { font-size: 60px; color: #ff0000; margin-bottom: 15px; }
+    .hero p { font-size: 20px; color: #ccc; }
+
+    /* NAUJIENOS */
+    .news { padding: 50px 20px; }
+    .news h2 { font-size: 40px; margin-bottom: 40px; color: #ff0000; text-align: center; }
+    .articles { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+    article { background: #1a1a1a; padding: 20px; width: 300px; border-radius: 12px; transition: 0.3s; box-shadow: 0 0 15px rgba(255,0,0,0.2); }
+    article:hover { background: #222; transform: translateY(-5px); }
+    article h3 { color: #ff0000; margin-bottom: 10px; }
+    article p { color: #ccc; margin-bottom: 10px; }
+    article a { color: #ff0000; text-decoration: none; font-weight: bold; }
+
+    /* MYGTUKAI */
+    .btn { display: inline-block; padding: 10px 20px; background: #ff0000; color: #fff; border-radius: 8px; text-decoration: none; transition: 0.3s; }
+    .btn:hover { background: #e60000; }
+
+    /* FOOTER */
+    footer { text-align: center; padding: 20px; background: #111; margin-top: 50px; }
+    footer a { color: #ff0000; text-decoration: none; margin: 0 10px; }
+
+    /* ANIMACIJA */
+    @keyframes fadeIn { from {opacity:0} to {opacity:1} }
+
+    /* RESPONSYVUMAS */
+    @media(max-width: 768px){
+      header { flex-direction: column; gap: 15px; }
+      .articles { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">BlazeRP.lt</div>
+    <nav>
+      <ul>
+        <li><a href="#">Pagrindinis</a></li>
+        <li><a href="#">Miesto Kronikos</a></li>
+        <li><a href="#">Naujienos</a></li>
+        <li><a href="#">Kontaktai</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Miesto Kronikos</h1>
+    <p>Naujausios naujienos ir įvykiai BlazeRP mieste.</p>
+    <a href="cfx.re/join/g5434x" class="btn">Prisijungti prie serverio</a>
+    <a href="https://discord.gg/yourserver" class="btn">Discord</a>
+  </section>
+
+  <!-- NAUJIENOS -->
+  <section class="news">
+    <h2>Naujausi straipsniai</h2>
+    <div class="articles">
+      <article>
+        <h3>BlazeRP 4.0 Pristatymas</h3>
+        <p>Serverio atnaujinimai, nauji miestai ir misijos.</p>
+        <a href="#">Skaityti daugiau</a>
+      </article>
+      <article>
+        <h3>Miesto gyventojų istorijos</h3>
+        <p>Interviu su aktyviais žaidėjais ir jų istorijos.</p>
+        <a href="#">Skaityti daugiau</a>
+      </article>
+      <article>
+        <h3>Specialūs įvykiai</h3>
+        <p>Artimiausi renginiai ir susitikimai mieste.</p>
+        <a href="#">Skaityti daugiau</a>
+      </article>
+      <article>
+        <h3>Techno naktiniai renginiai</h3>
+        <p>Mieste vykstantys vakarėliai ir koncertai.</p>
+        <a href="#">Skaityti daugiau</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 BlazeRP.lt | <a href="https://discord.gg/yourserver">Discord</a> | <a href="cfx.re/join/g5434x">Serverio IP</a></p>
+  </footer>
+
+  <script>
+    // Paprastas interaktyvumas
+    console.log("BlazeRP.lt Miesto Kronikos puslapis įkeltas!");
+  </script>
+</body>
+</html>
